@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @BGRahim
-- 👀 Interested in Artificial Intelligence  
+- 👀 Deeply interested in Artificial Intelligence  
 - 🌱 Currently learning Artificial Intelligence at ELTE, working on various kinds of porblems related to this field.
 
 
